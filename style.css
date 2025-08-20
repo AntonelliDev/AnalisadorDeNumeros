@@ -1,0 +1,59 @@
+body {
+  background-color: #b0c4b1;
+  color: #f7f7f7;
+  font-family: "Geist", sans-serif;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+section {
+  width: 500px;
+  background-color: #f7f7f7;
+  color: black;
+  margin: auto;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 5px 5px 10px #8da78ec2;
+}
+
+.btn {
+  background-color: #f7f7f7;
+  color: #353535;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  width: 100px;
+  height: 45px;
+  transition: 0.3s;
+  margin: 0.5rem;
+}
+
+.btn:hover {
+  background-color: #b0c4b1;
+  box-shadow: 0 0 0 5px #8da78ec2;
+  color: #fff;
+}
+
+select {
+  width: 200px;
+  padding: 0.5rem;
+  margin: 1rem 0rem;
+  color: #808080;
+  border: solid 2px #b0c4b1;
+  border-radius: 6px;
+}
+
+.inputnumero {
+  border: solid 2px #b0c4b1;
+  border-radius: 5px;
+  padding: 7px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
